@@ -1,10 +1,10 @@
 {
   "model": "ECMWF",
   "source": "https://www.tropicaltidbits.com/analysis/models/ecmwf/",
-  "latest_run": "2026121718",
-  "run_time_utc": "2026-12-17 18:00 UTC",
-  "run_time_taiwan": "2026-12-18 02:00 CST",
-  "generated_at": "2026-12-18T03:02:13.329063+00:00",
+  "latest_run": "2026121800",
+  "run_time_utc": "2026-12-18 00:00 UTC",
+  "run_time_taiwan": "2026-12-18 08:00 CST",
+  "generated_at": "2026-12-18T10:03:08.695889+00:00",
   "forecast_hours": [
     24,
     48,
